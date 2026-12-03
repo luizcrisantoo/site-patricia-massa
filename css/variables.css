@@ -1,0 +1,9 @@
+/* Paleta da Dra. Patrícia Massa: azul e laranja das artes do Instagram */
+:root {
+  --brand: #1f6f8b; --brand-strong: #185a71; --brand-deep: #114253; --gold: #fde0c2; --accent: #f08a3c; --wine: #0a2a35; --wine-deep: #061d25;
+  --bg-1: #f8fbfc; --bg-2: #edf4f7; --bg-3: #dbe9ee; --bg-4: #185a71; --bg-5: #134a5c; --bg-6: #114253; --bg-7: #0b2f3b;
+  --text: #162730; --text-muted: #465962; --text-on-dark: #fbf8f6; --text-on-dark-muted: #d3e6ed; --line: #dde9ee;
+  --font-title: 'Fraunces', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
